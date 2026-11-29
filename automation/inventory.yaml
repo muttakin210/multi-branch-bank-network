@@ -1,0 +1,13 @@
+# Management inventory. On real gear, set these to each device's loopback/mgmt IP.
+# device_type uses Netmiko platform names.
+defaults:
+  device_type: cisco_ios
+
+devices:
+  - { name: Core-RTR1, host: 10.255.3.2 }
+  - { name: Core-RTR2, host: 10.255.3.6 }
+  - { name: MLS1,       host: 10.255.3.1 }
+  - { name: MLS2,       host: 10.255.3.5 }
+  - { name: Br1-Router, host: 10.255.1.2 }
+  - { name: Br2-Router, host: 10.255.1.6 }
+  - { name: BR3-Router, host: 10.255.1.10 }
