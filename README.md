@@ -11,16 +11,22 @@ would ship on real gear.
 ![Switching](https://img.shields.io/badge/Switching-VTP%20%7C%20RPVST%2B%20%7C%20EtherChannel-orange)
 ![Edge](https://img.shields.io/badge/Edge-Dual--ISP%20NAT%20failover-blueviolet)
 ![Security](https://img.shields.io/badge/Security-ACL%20%7C%20Port--security%20%7C%20SSH-informational)
+![Status](https://img.shields.io/badge/Status-Built%20%26%20verified%20working-success)
 ![License](https://img.shields.io/badge/License-MIT-green)
 
 ---
 
 ## Topology
 
-![Reference topology](diagrams/reference-topology.png)
+**Built and verified in Cisco Packet Tracer** — hosts pull DHCP and reach the
+internet (8.8.8.8), the server farm, and other branches; multi-area OSPF fully
+converged end to end with the default route injected everywhere.
 
-A labeled engineering view (every device, port and cable type) is in
-[`diagrams/topology-labeled.png`](diagrams/topology-labeled.png); the logical
+![Live topology](diagrams/live-topology.png)
+
+The design reference and a labeled engineering view (every device, port and cable
+type) are in [`diagrams/reference-topology.png`](diagrams/reference-topology.png)
+and [`diagrams/topology-labeled.png`](diagrams/topology-labeled.png); the logical
 diagram and layer model are in [`topology/topology.md`](topology/topology.md).
 
 ```
